@@ -2,7 +2,7 @@
 
 ## Backend Developer | Python · Node.js · TypeScript · PostgreSQL
 
-I'm a Software Engineering student and aspiring Backend Developer focused on building APIs, internal tools, and data-driven applications.
+I'm a Software Engineering graduate and backend-focused developer passionate about building reliable APIs, internal tools, and data-driven applications.
 
 I have hands-on experience creating backend solutions for real operational workflows, including an internal CSV Data Editor built with Python, Flask, JavaScript, and React components, later integrated into a larger internal system. This experience helped me connect software development with real business needs, automation, and process improvement.
 
